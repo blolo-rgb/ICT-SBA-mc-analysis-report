@@ -1,0 +1,7 @@
+{
+  "gold_percent": 5,
+  "silver_percent": 10,
+  "bronze_percent": 15,
+  "school_award_rule": "total",
+  "num_questions": 40
+}
